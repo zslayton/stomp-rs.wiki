@@ -1,1 +1,1 @@
-Welcome to the stomp-rs wiki!
+[Release Notes](https://github.com/zslayton/stomp-rs/wiki/Releases)
