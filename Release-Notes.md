@@ -1,4 +1,9 @@
-## v0.2.0
+## v0.3.0
+* Heartbeat
+* Multithreaded Architecture
+* Writes are now buffered
+
+# v0.2.0
 * Callbacks now take a `&Frame` instead of a `Frame` to reduce allocations needed for bookkeeping.
 * Fixed a copy/paste error that prevented `Transaction::abort` from working properly.
 * Replaced calls to deprecated `String::append` and `Vec::as_slice` methods.
