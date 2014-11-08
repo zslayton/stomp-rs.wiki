@@ -1,3 +1,10 @@
+## v0.3.1
+Small changes to catch up after a number of breaking changes landed in the language.
+* Rename fail! to panic!
+* Update usage of &str with HashMap's find_equiv and pop_equiv
+* Constants made uppercase
+* Fixed renamed imports
+
 ## v0.3.0
 * Heartbeat
 * Multithreaded Architecture
