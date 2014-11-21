@@ -1,3 +1,8 @@
+## v0.3.2
+Tracking changes to Rust master:
+* Enums namespaced
+* Old *_with(...) methods supplanted by BorrowFrom based methods.
+
 ## v0.3.1
 Small changes to catch up after a number of breaking changes landed in the language.
 * Rename fail! to panic!
