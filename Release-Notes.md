@@ -1,5 +1,5 @@
 ## v0.3.3
-Minor updates to Cargo.toml in order to publish to crates.io.
+Minor updates to Cargo.toml in order to [publish](https://crates.io/crates/stomp) to crates.io.
 
 ## v0.3.2
 Tracking changes to Rust master:
