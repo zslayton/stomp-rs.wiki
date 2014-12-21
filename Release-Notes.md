@@ -1,3 +1,7 @@
+## v0.3.4
+* `proc` purged
+* `Copy` opted in
+
 ## v0.3.3
 Minor updates to Cargo.toml in order to [publish](https://crates.io/crates/stomp) to crates.io.
 
