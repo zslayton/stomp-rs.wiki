@@ -1,3 +1,13 @@
+## v0.3.6
+Tracked upstream changes:
+* `from_str` replaced with `parse`
+* `from_utf8` returns a `Result` instead of an `Option`
+* `std::slice::Items` became `collections::Iter`
+* `deriving` renamed to `derive`
+
+## v0.3.5
+This release was published to `crates.io`, but upon updating `rustc` it was found that it was already obsolete. Its changes are included in 0.3.6.
+
 ## v0.3.4
 * `proc` purged
 * `Copy` opted in
