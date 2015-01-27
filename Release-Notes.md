@@ -1,5 +1,5 @@
 ## v0.5.0
-* Introduced the ToMessageHandler trait, allowing the `Session::subscribe` method to take any of the following as its callback:
+* Introduced the `ToMessageHandler` trait, allowing the `Session::subscribe` method to take any of the following as its callback:
   * `Fn(&Frame) -> AckOrNack`
   * `FnMut(&Frame) -> AckOrNack`
   * `Sender<Frame>`
