@@ -1,3 +1,15 @@
+## v0.5.0
+* Introduced the ToMessageHandler trait, allowing the `Session::subscribe` method to take any of the following as its callback:
+  * `Fn(&Frame) -> AckOrNack`
+  * `FnMut(&Frame) -> AckOrNack`
+  * `Sender<Frame>`
+  * Custom implementation
+
+## v0.4.0
+* The subscription::MessageHandler trait replaced bare functions (fn) in subscriptions to allow state to be tracked across invocations.
+* @fribeiro1 added a convenience macro for creating a set of Headers (header_list!)
+* Updates to now-deprecated method calls
+
 ## v0.3.6
 Tracked upstream changes:
 * `from_str` replaced with `parse`
