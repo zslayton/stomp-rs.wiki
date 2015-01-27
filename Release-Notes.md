@@ -10,6 +10,12 @@
 * @fribeiro1 added a convenience macro for creating a set of Headers (header_list!)
 * Updates to now-deprecated method calls
 
+## v0.3.7
+Tracking upstream changes:
+* `isize`/`usize`
+* Threads are already detached by default following spawn()
+* macro_use pragma required for logging crate
+
 ## v0.3.6
 Tracked upstream changes:
 * `from_str` replaced with `parse`
