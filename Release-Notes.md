@@ -2,6 +2,8 @@
 * Rearranged example code following [this upstream change](https://github.com/rust-lang/rust/pull/21657).
 * Simplified implementations of `MessageHandler` and `ToMessageHandler`
 * Added groundwork for builder APIs
+* Added `examples` directory
+* `Transaction::abort` and `Transaction::commit` now consume `self`
 
 ## v0.5.1
 Minor cleanup, tracking upstream changes.
