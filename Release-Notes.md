@@ -1,3 +1,17 @@
+## v0.5.2
+* Rearranged example code following [this upstream change](https://github.com/rust-lang/rust/pull/21657).
+* Simplified implementations of `MessageHandler` and `ToMessageHandler`
+* Added groundwork for builder APIs
+
+## v0.5.1
+Minor cleanup, tracking upstream changes.
+* Added header_list! macro variant to simplify encoding Headers. Invoked as `header_list![ "key1" => "value1", "key2" => "value2", ... ]`
+* Modified `Session::send` and `Session::receive` to return an `IoResult`.
+* `std::io` renamed to `std::old_io` as Rust developers refactor `std::io`.
+* `#[allow(unstable)]` dropped in favor of per-feature allow statements
+
+
+
 ## v0.5.0
 * Introduced the `ToMessageHandler` trait, allowing the `Session::subscribe` method to take any of the following as its callback:
   * `Fn(&Frame) -> AckOrNack`
