@@ -1,3 +1,23 @@
+## v0.8.0
+* Created a `ToFrameBody` trait to reduce noise at the `Session::message` callsite.
+* Removed the `Session::send_text` and `Session::send_bytes` methods as well as their counterparts in Transaction
+* `mime_type` is no longer a required parameter for `Session::message`. A `ContentType` can now be specified as an `OptionSetter` if desired.
+* Exposed the `MessageBuilder` API from `Transaction`.
+
+## v0.7.0
+* Created `FrameHandler` trait to make error and receipt handling more ergonomic. Closures and custom structs are now supported.
+* A per-message `ReceiptHandler` mechanism was added, allowing the developer to react statefully to the server's confirmation that a message was processed.
+* SUBSCRIBE frames can now request a receipt by specifying a `ReceiptHandler` via the `SubscriptionBuilder`.
+
+## v0.6.0
+* Builder APIs for Sessions, Subscriptions and Messages. Allows for setting:
+  * Custom headers
+  * Suppressed headers
+  * Heartbeat parameters
+  * Credentials
+  * Ack mode
+* Tracking upstream change to the `parse` method's return value
+
 ## v0.5.2
 * Rearranged example code following [this upstream change](https://github.com/rust-lang/rust/pull/21657).
 * Simplified implementations of `MessageHandler` and `ToMessageHandler`
